@@ -1,0 +1,39 @@
+{
+  "id": "./",
+  "name": "কুইজ জগৎ",
+  "short_name": "কুইজ জগৎ",
+  "description": "সৌরজগৎ, শীতকাল, গণিত, পোষা পাখি ও মাছ নিয়ে ১০০+ প্রশ্নের বাংলা কুইজ",
+  "lang": "bn",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef0ff",
+  "theme_color": "#4b5bd6",
+  "categories": [
+    "education",
+    "games",
+    "kids"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
